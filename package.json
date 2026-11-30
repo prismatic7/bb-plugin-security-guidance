@@ -1,6 +1,6 @@
 {
   "name": "bb-plugin-security-guidance",
-  "version": "0.4.1",
+  "version": "0.4.2",
   "type": "module",
   "engines": {
     "bb": ">=0.50",
@@ -30,5 +30,15 @@
     "build": "tsc -p tsconfig.json",
     "bundle": "bb plugin build .",
     "test": "node --test test/patterns.test.ts test/gate.test.ts"
+  },
+  "keywords": [
+    "bb-plugin",
+    "security",
+    "static-analysis",
+    "code-quality",
+    "safety"
+  ],
+  "bbMarketplace": {
+    "category": "security"
   }
 }
